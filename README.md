@@ -78,7 +78,7 @@ You can, of course, add things to the bottom, but just remember to ditch the com
 }
 ```
 
-For some examples using other non-affiliated mods, see the "addons" that I made/balanced in [redirect to the page here]. You can add them to your `betterwithcrucibles_recipes.json` file where-ever you like.
+For some examples using other non-affiliated mods, see the "addons" that I made/balanced in **ADDONS.md**. You can add them to your `betterwithcrucibles_recipes.json` file where-ever you like.
 
 
 ## Multiplayer support?
