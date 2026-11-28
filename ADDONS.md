@@ -1,4 +1,4 @@
-### Better With Aether
+### [Better With Aether](https://modrinth.com/mod/better-with-aether-bta)
 ```
   "aether:item/armor_helmet_zanite": [
     {
@@ -240,7 +240,7 @@
   ],
 ```
 
-### MoonMoonMoon
+### [MoonMoonMoon](https://modrinth.com/mod/moonmoonmoon)
 ```
   "moonsteel:item/armor_helmet_moonsteel": [
     {
@@ -420,13 +420,10 @@
       "count": 32
     }
   ]
+```
 
-
-</details>
-
-<details>
-<summary><strong>Paxels</strong> (4 recipes)</summary>
-
+### [Paxels](https://modrinth.com/mod/paxels-bta)
+```
   "paxels:item/tool_paxel_iron": [
     {
       "item": "minecraft:item/ingot_iron",
@@ -453,7 +450,7 @@
   ],
 ```
 
-#### Iron Furnaces
+### (Iron Furnaces)[https://modrinth.com/mod/iron-furnaces-bta]
 ```
   "ironfurnaces:block/furnace_iron_idle": [
     {
@@ -517,7 +514,7 @@
   ],
 ```
 
-#### Iron Chests
+### [Iron Chests](https://modrinth.com/mod/iron-chest-bta)
 ```
   "ironchest:block/iron_chest": [
     {
@@ -565,7 +562,7 @@
   ],
 ```
 
-#### Super Duper Octo Fishstick
+### [Super Duper Octo Fishstick](https://modrinth.com/mod/super-duper-octo-fishstick)
 ```
   "sdof:block/iron_plating": [
     {
@@ -581,7 +578,7 @@
   ],
 ```
 
-#### Better With Enchanting
+### [Better With Enchanting](https://modrinth.com/mod/better-with-enchanting)
 ```
   "betterwithenchanting:block/enchantment_table": [
     {
@@ -591,7 +588,7 @@
   ],
 ```
 
-#### Better Than Battle Towers
+### (Better Than Battle Towers)[https://modrinth.com/mod/better-than-battle-towers]
 ```
   "betterbattletowers:block/prison_bar": [
     {
@@ -605,7 +602,7 @@
   ],
 ```
 
-#### Better With Backpacks
+### [Better With Backpacks](https://modrinth.com/mod/better-with-backpacks)
 ```
   "betterwithbackpacks:item/backpack_iron": [
     {
