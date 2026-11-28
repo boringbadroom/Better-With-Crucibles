@@ -450,7 +450,7 @@
   ],
 ```
 
-### (Iron Furnaces)[https://modrinth.com/mod/iron-furnaces-bta]
+### [Iron Furnaces](https://modrinth.com/mod/iron-furnaces-bta)
 ```
   "ironfurnaces:block/furnace_iron_idle": [
     {
@@ -588,7 +588,7 @@
   ],
 ```
 
-### (Better Than Battle Towers)[https://modrinth.com/mod/better-than-battle-towers]
+### [Better Than Battle Towers](https://modrinth.com/mod/better-than-battle-towers)
 ```
   "betterbattletowers:block/prison_bar": [
     {
