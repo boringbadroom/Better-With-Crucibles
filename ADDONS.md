@@ -240,6 +240,76 @@
   ],
 ```
 
+### [Better With Enchanting](https://modrinth.com/mod/better-with-enchanting)
+```
+  "betterwithenchanting:block/enchantment_table": [
+    {
+      "item": "minecraft:item/diamond",
+      "count": 2
+    }
+  ],
+```
+
+### [Better Than Battle Towers](https://modrinth.com/mod/better-than-battle-towers)
+```
+  "betterbattletowers:block/prison_bar": [
+    {
+      "item": "minecraft:item/ingot_iron",
+      "count": 2
+    },
+    {
+      "item": "minecraft:item/olivine",
+      "count": 2
+    }
+  ],
+```
+
+### [Better With Backpacks](https://modrinth.com/mod/better-with-backpacks)
+```
+  "betterwithbackpacks:item/backpack_iron": [
+    {
+      "item": "betterwithbackpacks:item/backpack_leather",
+      "count": 1
+    },
+    {
+      "item": "minecraft:item/ingot_iron",
+      "count": 8
+    }
+  ],
+  "betterwithbackpacks:item/backpack_gold": [
+    {
+      "item": "betterwithbackpacks:item/backpack_leather",
+      "count": 1
+    },
+    {
+      "item": "minecraft:item/ingot_iron",
+      "count": 8
+    },
+    {
+      "item": "minecraft:item/ingot_gold",
+      "count": 8
+    }
+  ],
+  "betterwithbackpacks:item/backpack_diamond": [
+    {
+      "item": "betterwithbackpacks:item/backpack_leather",
+      "count": 1
+    },
+    {
+      "item": "minecraft:item/ingot_iron",
+      "count": 8
+    },
+    {
+      "item": "minecraft:item/ingot_gold",
+      "count": 8
+    },
+    {
+      "item": "minecraft:item/diamond",
+      "count": 8
+    }
+  ],
+```
+
 ### [MoonMoonMoon](https://modrinth.com/mod/moonmoonmoon)
 ```
   "moonsteel:item/armor_helmet_moonsteel": [
@@ -445,7 +515,7 @@
   "paxels:item/tool_paxel_steel": [
     {
       "item": "minecraft:item/ingot_steel_crude",
-      "count": 7
+      "count": 21
     }
   ],
 ```
@@ -574,76 +644,6 @@
     {
       "item": "minecraft:item/ingot_steel_crude",
       "count": 3
-    }
-  ],
-```
-
-### [Better With Enchanting](https://modrinth.com/mod/better-with-enchanting)
-```
-  "betterwithenchanting:block/enchantment_table": [
-    {
-      "item": "minecraft:item/diamond",
-      "count": 2
-    }
-  ],
-```
-
-### [Better Than Battle Towers](https://modrinth.com/mod/better-than-battle-towers)
-```
-  "betterbattletowers:block/prison_bar": [
-    {
-      "item": "minecraft:item/ingot_iron",
-      "count": 2
-    },
-    {
-      "item": "minecraft:item/olivine",
-      "count": 2
-    }
-  ],
-```
-
-### [Better With Backpacks](https://modrinth.com/mod/better-with-backpacks)
-```
-  "betterwithbackpacks:item/backpack_iron": [
-    {
-      "item": "betterwithbackpacks:item/backpack_leather",
-      "count": 1
-    },
-    {
-      "item": "minecraft:item/ingot_iron",
-      "count": 8
-    }
-  ],
-  "betterwithbackpacks:item/backpack_gold": [
-    {
-      "item": "betterwithbackpacks:item/backpack_leather",
-      "count": 1
-    },
-    {
-      "item": "minecraft:item/ingot_iron",
-      "count": 8
-    },
-    {
-      "item": "minecraft:item/ingot_gold",
-      "count": 8
-    }
-  ],
-  "betterwithbackpacks:item/backpack_diamond": [
-    {
-      "item": "betterwithbackpacks:item/backpack_leather",
-      "count": 1
-    },
-    {
-      "item": "minecraft:item/ingot_iron",
-      "count": 8
-    },
-    {
-      "item": "minecraft:item/ingot_gold",
-      "count": 8
-    },
-    {
-      "item": "minecraft:item/diamond",
-      "count": 8
     }
   ],
 ```
