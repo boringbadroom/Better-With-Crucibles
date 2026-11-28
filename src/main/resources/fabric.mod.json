@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "betterwithcrucibles",
+	"version": "${version}",
+	"name": "Better With Crucibles",
+	"description": "Melt down your items into re-usable resources.",
+	"authors": [
+		"roomy"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"icon": "icon.png",
+	"license": "CC0-1.0",
+	"environment": "*",
+"entrypoints": {
+		"main": [
+			"roomy.betterwithcrucibles.BetterWithCrucibles"
+		],
+		"client": [
+			"roomy.betterwithcrucibles.BetterWithCruciblesClient"
+		]
+	},
+	"mixins": [
+		"betterwithcrucibles.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${fabricloader}",
+		"minecraft": "*",
+		"java": ">=${java}"
+	},
+	"suggests": {
+		"modmenu": ">=${modmenu}"
+	}
+}
