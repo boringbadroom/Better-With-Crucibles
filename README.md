@@ -13,31 +13,73 @@ When you insert a valid tool, item, or piece of armor into the Crucible, it will
 \* *Mostlys!*
 
 You can add an item not listed + its output inside of the generated config file, or modify existing behaviors to manually add compatibility with any other mod.
-
-Snippet:
+To do so, go to `betterwithcrucibles_recipes.json` (after you run the mod) and add an item, and what it should output + its count after the  `"recipes"` object. I find it easiest to just add anything new to the top of the list; ordering doesn't necessarily matter here.
 ```
-"recipes": {
-    "minecraft:item/armor_helmet_iron": [
+...
+  "recipes": {
+    "modname:block/block_itemname": [
       {
-        "item": "minecraft:item/ingot_iron",
+        "item": "minecraft:item/ingot_steel_crude",
+        "count": 3
+      },
+      {
+        "item": "modname:item/itemname",
         "count": 5
       }
     ],
-    "examplemod:item/example_helmet_tier": [
-      {
-        "item": "examplemod:item/tier",
-        "count": 5
-      }
-    ],
-    "minecraft:item/coal": [
+    "minecraft:item/armor_chestplate_diamond": [
       {
         "item": "minecraft:item/diamond",
-        "count": 64
+        "count": 8
+      },
+      {
+        "item": "modname:item/thingthataddsontothediamondchestplaterecipeandalsohasaprettylongname",
+        "count": 1
       }
     ],
+...
+```
+You can, of course, add things to the bottom, but just remember to ditch the comma once you finish adding your stuff.
+```
+...
+    "minecraft:item/armor_boots_chainmail": [
+      {
+        "item": "minecraft:item/chainlink",
+        "count": 4
+      }
+    ],
+    "minecraft:item/armor_wolf_chainmail": [
+      {
+        "item": "minecraft:item/chainlink",
+        "count": 7
+      }
+    ]
+    "modname:block/block_itemname": [
+      {
+        "item": "minecraft:item/ingot_steel_crude",
+        "count": 3
+      },
+      {
+        "item": "modname:item/itemname",
+        "count": 5
+      }
+    ],
+    "minecraft:item/armor_chestplate_diamond": [
+      {
+        "item": "minecraft:item/diamond",
+        "count": 8
+      },
+      {
+        "item": "modname:item/thingthataddsontothediamondchestplaterecipeandalsohasaprettylongname",
+        "count": 1
+      }
+    ]
+  }
+}
 ```
 
-I am not entirely against writing compatibility for other mods like **[MoonMoonMoon](https://modrinth.com/mod/moonmoonmoon)**, **[DEEP](https://modrinth.com/mod/deepbta)**, and/or **[Better With Aether](https://modrinth.com/mod/better-with-aether-bta)**, but this mod was cranked out all in a single night, and as of writing this I am hardly awake.
+For some examples using other non-affiliated mods, see the "addons" that I made/balanced in [redirect to the page here]. You can add them to your `betterwithcrucibles_recipes.json` file where-ever you like.
+
 
 ## Multiplayer support?
 I haven't tested it yet. It may work, it may not work, I genuinely have no clue.
