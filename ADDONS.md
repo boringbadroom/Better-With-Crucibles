@@ -584,7 +584,7 @@
   ],
 ```
 
-### [Iron s](https://modrinth.com/mod/iron--bta)
+### [Iron Chests](https://modrinth.com/mod/iron-chest-bta)
 ```
   "ironchest:block/iron_chest": [
     {
