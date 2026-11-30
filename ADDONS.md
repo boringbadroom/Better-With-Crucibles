@@ -90,7 +90,7 @@
       "count": 5
     }
   ],
-  "aether:item/armor_chestplate_gravitite": [
+  "aether:item/armor_plate_gravitite": [
     {
       "item": "aether:block/block_gravitite",
       "count": 8
@@ -322,7 +322,7 @@
       "count": 18
     }
   ],
-  "moonsteel:item/armor_chestplate_moonsteel": [
+  "moonsteel:item/armor_plate_moonsteel": [
     {
       "item": "minecraft:item/ingot_steel_crude",
       "count": 8
@@ -529,7 +529,7 @@
     },
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     }
   ],
   "ironfurnaces:block/furnace_gold_idle": [
@@ -539,11 +539,11 @@
     },
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_gold",
-      "count": 7
+      "count": 8
     }
   ],
   "ironfurnaces:block/furnace_diamond_idle": [
@@ -553,15 +553,15 @@
     },
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_gold",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/diamond",
-      "count": 7
+      "count": 8
     }
   ],
   "ironfurnaces:block/furnace_steel_idle": [
@@ -571,11 +571,11 @@
     },
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_gold",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_steel_crude",
@@ -584,46 +584,46 @@
   ],
 ```
 
-### [Iron Chests](https://modrinth.com/mod/iron-chest-bta)
+### [Iron s](https://modrinth.com/mod/iron--bta)
 ```
   "ironchest:block/iron_chest": [
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     }
   ],
   "ironchest:block/gold_chest": [
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_gold",
-      "count": 7
+      "count": 8
     }
   ],
   "ironchest:block/diamond_chest": [
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_gold",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/diamond",
-      "count": 7
+      "count": 8
     }
   ],
   "ironchest:block/steel_chest": [
     {
       "item": "minecraft:item/ingot_iron",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_gold",
-      "count": 7
+      "count": 8
     },
     {
       "item": "minecraft:item/ingot_steel_crude",
